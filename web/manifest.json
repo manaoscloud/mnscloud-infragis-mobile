@@ -1,7 +1,7 @@
 {
   "name": "MNSCloud InfraGIS",
   "short_name": "InfraGIS",
-  "id": ".",
+  "id": "/mnscloud-infragis",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",
