@@ -3,10 +3,16 @@
   "repository": "manaoscloud/mnscloud-infragis-mobile",
   "channels": {
     "stable": {
-      "version": "0.1.2",
-      "ref": "v0.1.2",
-      "releasedAt": "2026-10-24T00:43:39Z",
-      "minimumVersion": "0.1.0"
+      "version": "0.1.21",
+      "ref": "v0.1.21",
+      "releasedAt": "2026-11-30T00:18:05Z",
+      "minimumVersion": "0.1.0",
+      "artifact": {
+        "name": "mnscloud-infragis-mobile-web-v0.1.21.tar.gz",
+        "sha256": "deff519a98ad18ff4528d23dcd9e9a961ccb66d8f6d498fdda9e3fae93d4bbc7",
+        "sizeBytes": 14799457,
+        "contentType": "application/gzip"
+      }
     }
   }
 }
